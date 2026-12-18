@@ -14,6 +14,10 @@ This repository is organized as follows:
 
 Each directory contains its own README with more detailed information about its contents and usage.
 
+## Related OpenTelemetry Repositories
+
+- [`last9/opentelemetry-examples`](https://github.com/last9/opentelemetry-examples): Language SDK and OpenTelemetry Collector configuration examples across Go, Python, Node.js, Ruby, Java, and cloud platforms.
+- [`last9/gpu-telemetry`](https://github.com/last9/gpu-telemetry): OpenTelemetry GPU telemetry agent (`l9gpu`) and `k8sprocessor` / `slurmprocessor` collector plugins for NVIDIA, AMD Instinct, and Intel Gaudi clusters.
 
 ## Contributing
 
